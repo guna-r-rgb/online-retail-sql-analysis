@@ -4,7 +4,7 @@ Intermediate SQL analysis on 800,000+ retail transactions using window functions
 subqueries, and SQLite — covering revenue trends, customer segmentation, and
 seasonal patterns across 41 countries.
 
-**Status:** In progress — data loaded and combined from source Excel sheets.
+**Status:** In progress — data cleaned (nulls, cancellations, invalid quantities/prices removed) and loaded into a SQLite database.
 
 ## Tech Stack
 Python, Pandas, SQLite, Matplotlib
